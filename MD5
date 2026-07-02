@@ -1,0 +1,15 @@
+5d3459fb3b52ddae2bec64031a38ca75 *DESCRIPTION
+18c36beaf49c47db07e1b1925380872f *LICENSE
+702ec5ec01e49b13fbcb9bce8e047db5 *NAMESPACE
+066f6d051862259505bb4b211026929e *R/parcxl.R
+2be336e73bbb0a4372e26c165b3b87ab *inst/extdata/test.xlsx
+aed171591b759e9ffeb748d9c5a18afe *man/core_export_sheets.Rd
+2311b2bda6d85862e5ea4321e9dc0b21 *man/core_remove_formula.Rd
+c62edeb850e6ac4258e120078e5d7a30 *man/escape_xml_string.Rd
+7d3bc4bf59429e2cc757cbfc3bcddcf4 *man/export_sheets.Rd
+5adf95947dee024db679c122cd1ec1c7 *man/remove_formula.Rd
+09f8fcd5c979dc41d145c5d012983748 *man/validate_xlsx_ext.Rd
+cc6b685ff92453642569ca7a93e79487 *man/with_zip_wrapper.Rd
+e6d89a05deadfee2745a7ed1fa7bcf99 *man/write_minimal_template.Rd
+80cf62e0286d94e61c8399d21fcd4014 *tests/testthat.R
+93e0828ae3ec1bdf446f007bc9b2d4de *tests/testthat/test-parcxl.R
